@@ -1,0 +1,71 @@
+/* RAWAGO Cockpit — finition premium, styles strictement scoped */
+.cockpit-page{
+  --cp-navy:#1A1A2E;--cp-orange:#F97316;--cp-orange-soft:#FF9B5B;
+  --cp-ink:#25253A;--cp-muted:#737487;--cp-line:#E8E8EF;--cp-paper:#F8F8FA;
+  max-width:1480px!important;margin:0 auto!important;padding:34px clamp(22px,6vw,88px) 52px!important;
+  background:linear-gradient(180deg,#fff 0%,#fafafd 100%)!important;color:var(--cp-ink)!important;
+  font-family:Inter,"DM Sans",Arial,sans-serif!important;
+}
+.cockpit-page *{box-sizing:border-box}
+.cockpit-page .cockpit-actionbar{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.cockpit-page .cockpit-quick-open,.cockpit-page .cockpit-focus-toggle{min-height:44px!important;padding:11px 18px!important;border-radius:999px!important;font-weight:750!important;font-size:12px!important;transition:transform .2s,box-shadow .2s!important}
+.cockpit-page .cockpit-quick-open{background:var(--cp-orange)!important;border:1px solid var(--cp-orange)!important;color:#fff!important;box-shadow:0 8px 20px #f9731628}
+.cockpit-page .cockpit-focus-toggle{background:#fff!important;border:1px solid var(--cp-line)!important;color:var(--cp-navy)!important}
+.cockpit-page .cockpit-quick-open:hover,.cockpit-page .cockpit-focus-toggle:hover{transform:translateY(-2px);box-shadow:0 10px 24px #1a1a2e12}
+.cockpit-page .cockpit-topline{margin-bottom:28px!important}
+.cockpit-page .cockpit-topline a{color:var(--cp-navy)!important;border-color:var(--cp-line)!important}
+.cockpit-page .cockpit-topline span{color:#858598!important;font-weight:700}
+.cockpit-page .cockpit-welcome{position:relative;isolation:isolate;grid-template-columns:minmax(0,1.3fr) minmax(300px,.7fr)!important;gap:clamp(28px,4vw,64px)!important;padding:clamp(34px,5vw,66px)!important;border:1px solid #28283e;border-radius:28px!important;background:radial-gradient(circle at 88% 8%,#34344f 0,transparent 34%),linear-gradient(125deg,#19192d 0%,#22223a 100%)!important;box-shadow:0 24px 65px #1a1a2e20;overflow:hidden}
+.cockpit-page .cockpit-welcome:after{content:"";position:absolute;z-index:-1;width:360px;height:360px;border:1px solid #ffffff12;border-radius:50%;right:26%;bottom:-290px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff05}
+.cockpit-page .cockpit-eyebrow{color:var(--cp-orange)!important;font-size:12px!important;letter-spacing:.18em!important;margin-bottom:25px!important}
+.cockpit-page .cockpit-welcome h1{font-family:Inter,"DM Sans",Arial,sans-serif!important;font-size:clamp(42px,5.5vw,76px)!important;line-height:1.04!important;letter-spacing:-.065em!important;font-weight:850!important;color:#fff!important;margin:0 0 20px!important;max-width:850px}
+.cockpit-page .cockpit-welcome h1 em{color:var(--cp-orange-soft)!important;font-style:normal!important}
+.cockpit-page .cockpit-welcome p{color:#d4d4e1!important;font-size:clamp(14px,1.15vw,17px)!important;line-height:1.85!important;max-width:650px!important;margin:0!important}
+.cockpit-page .cockpit-welcome-card{min-height:270px!important;justify-content:center!important;padding:clamp(26px,3vw,40px)!important;border:1px solid #ffffff!important;border-radius:22px!important;background:linear-gradient(145deg,#fff 0%,#f3f3f8 100%)!important;box-shadow:0 18px 48px #09091a40!important}
+.cockpit-page .cockpit-orbit{width:72px!important;height:72px!important;color:var(--cp-orange)!important;background:#fff4ec!important;box-shadow:0 0 0 10px #fff0e5!important}
+.cockpit-page .cockpit-welcome-card strong{color:var(--cp-navy)!important;font-family:Georgia,serif!important;font-size:clamp(19px,1.5vw,24px)!important;line-height:1.3!important}
+.cockpit-page .cockpit-welcome-card span{color:#747487!important;font-size:14px!important}
+.cockpit-page .cockpit-daily-stats{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:13px!important;margin:16px 0 30px!important}
+.cockpit-page .cockpit-daily-stats>div{display:grid!important;grid-template-columns:24px 1fr!important;align-items:center!important;column-gap:10px!important;row-gap:3px!important;padding:19px 18px!important;border:1px solid var(--cp-line)!important;border-radius:16px!important;background:#fff!important;box-shadow:0 8px 24px #1a1a2e08!important;min-width:0}
+.cockpit-page .cockpit-daily-stats svg{grid-row:1/3;color:var(--cp-orange)!important}
+.cockpit-page .cockpit-daily-stats strong{font-size:23px!important;line-height:1.1!important;color:var(--cp-navy)!important;font-weight:850!important;font-variant-numeric:tabular-nums}
+.cockpit-page .cockpit-daily-stats span{font-size:10px!important;line-height:1.45!important;color:var(--cp-muted)!important}
+.cockpit-page .cockpit-grid{gap:18px!important;margin:28px 0 34px!important}
+.cockpit-page .cockpit-card{padding:clamp(22px,2.4vw,32px)!important;border:1px solid var(--cp-line)!important;border-radius:20px!important;background:#fff!important;box-shadow:0 12px 34px #1a1a2e08!important;transition:transform .22s,box-shadow .22s,border-color .22s!important}
+.cockpit-page .cockpit-card:hover{transform:translateY(-3px);border-color:#d8d8e5!important;box-shadow:0 18px 42px #1a1a2e10!important}
+.cockpit-page .cockpit-card-title{color:var(--cp-orange)!important;margin-bottom:22px!important}
+.cockpit-page .cockpit-card-title h2{font-family:Inter,"DM Sans",Arial,sans-serif!important;color:var(--cp-navy)!important;font-size:clamp(21px,1.8vw,27px)!important;font-weight:800!important;letter-spacing:-.045em!important}
+.cockpit-page .cockpit-label{color:var(--cp-orange)!important;font-size:9px!important;letter-spacing:.16em!important}
+.cockpit-page .cockpit-muted{color:var(--cp-muted)!important;font-size:12px!important}
+.cockpit-page .cockpit-timer span{color:var(--cp-navy)!important;font-weight:800!important;letter-spacing:-.045em!important}
+.cockpit-page .cockpit-timer small{color:var(--cp-orange)!important}
+.cockpit-page .cockpit-timer-modes button.active{background:#fff1e8!important;border-color:#ffd2b8!important;color:#c6530b!important}
+.cockpit-page .cockpit-primary{background:var(--cp-orange)!important;color:#fff!important;border-radius:10px!important;box-shadow:0 7px 18px #f9731625}
+.cockpit-page .cockpit-icon-btn{border-radius:10px!important}
+.cockpit-page .cockpit-session-count,.cockpit-page .cockpit-note-footer span:first-child{color:#c65b16!important}
+.cockpit-page .cockpit-goal-list button{border-radius:10px!important;color:#5e5e72!important}
+.cockpit-page .cockpit-goal-list button.selected{background:#fff3eb!important;border-color:#ffc9a8!important;color:#a9480d!important}
+.cockpit-page .cockpit-name-label{color:#77778a!important}
+.cockpit-page .cockpit-name-label input,.cockpit-page .cockpit-task-form input,.cockpit-page .cockpit-notes textarea,.cockpit-page .cockpit-capture-modal textarea{border-color:#e5e5ed!important;border-radius:10px!important;background:#fcfcfe!important;color:var(--cp-ink)!important}
+.cockpit-page .cockpit-name-label input:focus,.cockpit-page .cockpit-task-form input:focus,.cockpit-page .cockpit-notes textarea:focus,.cockpit-page .cockpit-capture-modal textarea:focus{outline:0!important;border-color:var(--cp-orange)!important;box-shadow:0 0 0 3px #f973161c!important}
+.cockpit-page .cockpit-task-form button{background:#fff1e8!important;color:#c6530b!important;border-radius:10px!important}
+.cockpit-page .cockpit-progress-track span{background:linear-gradient(90deg,var(--cp-orange),var(--cp-orange-soft))!important}
+.cockpit-page .cockpit-task label{color:#55556b!important}
+.cockpit-page .cockpit-task label input{accent-color:var(--cp-orange)!important}
+.cockpit-page .cockpit-clear-done{color:#c6530b!important}
+.cockpit-page .cockpit-notes textarea{background:#fcfcfe!important;min-height:190px!important}
+.cockpit-page .cockpit-discovery{display:flex!important;gap:18px!important;padding:clamp(22px,3vw,34px)!important;border:1px solid #e7e7ef!important;border-radius:20px!important;background:linear-gradient(110deg,#fff8f2,#f8f8fc)!important;color:var(--cp-orange)!important}
+.cockpit-page .cockpit-discovery strong{color:var(--cp-navy)!important;font-family:Inter,"DM Sans",Arial,sans-serif!important;font-size:17px!important;font-weight:800!important}
+.cockpit-page .cockpit-discovery p{color:var(--cp-muted)!important}
+.cockpit-page .cockpit-discovery a{color:#c6530b!important}
+.cockpit-page .cockpit-footer{margin-top:18px!important;padding:22px!important;border-radius:0 0 14px 14px!important;background:var(--cp-navy)!important;color:#d7d7e3!important;font-size:10px!important}
+.cockpit-page .cockpit-footer span{color:#b7b7c8!important}
+.cockpit-page .cockpit-capture-modal{border:1px solid var(--cp-line)!important;border-radius:20px!important;box-shadow:0 30px 90px #10102035!important}
+.cockpit-page .cockpit-capture-modal h2{color:var(--cp-navy)!important}
+.cockpit-page .cockpit-capture-switch button.active{background:#fff1e8!important;color:#b84b0b!important;border-color:#ffc9a8!important}
+.cockpit-page.is-focus-mode .cockpit-welcome,.cockpit-page.is-focus-mode .cockpit-daily-stats,.cockpit-page.is-focus-mode .cockpit-goal,.cockpit-page.is-focus-mode .cockpit-tasks,.cockpit-page.is-focus-mode .cockpit-notes,.cockpit-page.is-focus-mode .cockpit-discovery,.cockpit-page.is-focus-mode .cockpit-footer{display:none!important}
+.cockpit-page.is-focus-mode .cockpit-grid{grid-template-columns:minmax(0,760px)!important;justify-content:center!important}
+.cockpit-page.is-focus-mode .cockpit-focus{padding:clamp(35px,7vw,80px)!important}
+@media(max-width:900px){.cockpit-page .cockpit-welcome{grid-template-columns:1fr!important}.cockpit-page .cockpit-welcome-card{min-height:210px!important}.cockpit-page .cockpit-daily-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:650px){.cockpit-page{padding:18px 15px 32px!important}.cockpit-page .cockpit-actionbar{justify-content:stretch}.cockpit-page .cockpit-actionbar button{flex:1;justify-content:center}.cockpit-page .cockpit-welcome{padding:28px 22px!important;border-radius:20px!important}.cockpit-page .cockpit-welcome h1{font-size:clamp(37px,10vw,52px)!important}.cockpit-page .cockpit-welcome-card{min-height:190px!important}.cockpit-page .cockpit-daily-stats{gap:9px!important}.cockpit-page .cockpit-daily-stats>div{padding:13px 11px!important;grid-template-columns:20px 1fr!important}.cockpit-page .cockpit-daily-stats strong{font-size:19px!important}.cockpit-page .cockpit-daily-stats span{font-size:9px!important}.cockpit-page .cockpit-grid{grid-template-columns:1fr!important}.cockpit-page .cockpit-discovery{flex-wrap:wrap!important}.cockpit-page .cockpit-discovery>div{flex:1 1 calc(100% - 45px)!important}.cockpit-page .cockpit-discovery a{flex:1 1 100%!important;padding:8px 0}.cockpit-page .cockpit-footer{flex-direction:column!important}.cockpit-page .cockpit-footer span{text-align:left!important}}
+@media(prefers-reduced-motion:reduce){.cockpit-page *{animation:none!important;transition:none!important}}

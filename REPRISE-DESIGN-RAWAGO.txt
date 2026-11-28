@@ -1,0 +1,15 @@
+REPRISE CIBLEE DU DESIGN RAWAGO — 28/11/2026
+
+Modification effectuee :
+- src/main.jsx charge maintenant src/rawago-editorial-theme.css juste apres src/style.css.
+- Le fichier CSS editorial existant est conserve sans modification.
+- Aucun composant React, aucune route, aucune logique metier, aucun appel Supabase n'a ete modifie.
+
+Pourquoi :
+Le fichier rawago-editorial-theme.css etait present dans src mais n'etait importe ni par main.jsx ni par App.jsx. Ses styles ne pouvaient donc pas etre appliques.
+
+A noter :
+- node_modules et .env.local sont volontairement exclus de cette archive.
+- Pour lancer sous Windows PowerShell : npm.cmd install puis npm.cmd run dev.
+- La compilation n'a pas pu etre validee dans l'environnement de verification : le node_modules fourni dans le ZIP ne contient pas le binding natif Linux requis par la version de Rolldown/Vite. Cela ne prouve pas une erreur du code source ; il faudra reinstaller les dependances sur le PC Windows avant le test.
+- Les autres fichiers du projet sont conserves tels qu'ils etaient dans l'archive recue.
